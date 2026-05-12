@@ -9,5 +9,4 @@ public class BeBlockChainWalletApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(BeBlockChainWalletApplication.class, args);
 	}
-
 }
